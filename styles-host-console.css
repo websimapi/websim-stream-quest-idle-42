@@ -189,7 +189,7 @@
 
 /* Floating re-open arrow that stays visible when panel is collapsed */
 .host-console-floating-toggle {
-    position: fixed;
+    position: absolute;
     right: 16px;
     bottom: 0;
     transform: translateY(-6px);
